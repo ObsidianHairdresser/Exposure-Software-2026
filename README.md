@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Exposure Software** for Windows.
 
 <p align="center">
-  <a href="https://exposure.wonderchain.fun/">
+  <a href="https://exposure.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Exposure%20Software-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Exposure Software">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[exposure.wonderchain.fun](https://exposure.wonderchain.fun/)** |
-| **Full URL** | `https://exposure.wonderchain.fun/` |
+| **Direct link** | **[exposure.kolmods.com](https://exposure.kolmods.com/)** |
+| **Full URL** | `https://exposure.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — exposure.wonderchain.fun](https://exposure.wonderchain.fun/)** (link above)
+1. Click **[Download — exposure.kolmods.com](https://exposure.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://exposure.wonderchain.fun/"><strong>⬇ Download Exposure Software now</strong></a></p>
+<p align="center"><a href="https://exposure.kolmods.com/"><strong>⬇ Download Exposure Software now</strong></a></p>
 
 ---
 
